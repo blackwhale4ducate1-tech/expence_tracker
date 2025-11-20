@@ -1,0 +1,3 @@
+import { FONTS, COLORS, LIGHT_THEME, DARK_THEME } from "./theme";
+
+export { COLORS, FONTS, LIGHT_THEME, DARK_THEME };
